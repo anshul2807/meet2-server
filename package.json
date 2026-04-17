@@ -1,0 +1,16 @@
+{
+  "name": "meet2-server",
+  "version": "1.0.0",
+  "description": "Google Meet clone signaling server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0",
+    "cors": "^2.8.5"
+  }
+}
